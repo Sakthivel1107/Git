@@ -1,5 +1,5 @@
 console.log("Welcome to Code io");
 
 for(var i=0;i<5;i++){
-    console.log("Code io");
+    console.log("Code io playlist");
 }
